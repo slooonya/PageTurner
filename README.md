@@ -86,13 +86,13 @@ git --version
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/slooonya/daily-reading-tracker.git
+git clone https://github.com/slooonya/PageTurner.git
 ```
 
 2. Navigate to the project directory:
 
  ```bash
- cd daily-reading-tracker
+ cd PageTurner
  ```
 
 3. Configure the environment variables:
